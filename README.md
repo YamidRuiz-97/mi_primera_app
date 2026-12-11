@@ -1,17 +1,68 @@
-# mi_primera_app
+# Cursos ADSO
 
-A new Flutter project.
+## Integrantes
+- Yamid H. Ruiz Bejarano
 
-## Getting Started
+## Descripción de la aplicación
+Cursos ADSO es una aplicación móvil desarrollada en Flutter y Dart que permite visualizar una lista de cursos de formación, consultar sus detalles y realizar una inscripción.
 
-This project is a starting point for a Flutter application.
+La aplicación cuenta con tres vistas principales:
 
-A few resources to get you started if this is your first Flutter project:
+1. **Inicio de sesión:** formulario con validación de correo electrónico y contraseña.
+2. **Lista de cursos:** muestra cinco cursos disponibles con su nombre y duración.
+3. **Detalle del curso:** presenta el instructor, las horas, la descripción y permite realizar o cancelar la inscripción.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tecnologías utilizadas
+- Flutter
+- Dart
+- Visual Studio Code
+- Android Studio
+- Git
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Estructura del proyecto
+
+```text
+lib/
+├── main.dart
+├── models/
+│   └── curso.dart
+└── views/
+    ├── login_view.dart
+    ├── home_view.dart
+    └── detail_view.dart
+```
+
+## Capturas de pantalla
+
+### 1. Inicio de sesión
+![Inicio de sesión](evidencias/01_inicio_sesion.png)
+
+### 2. Lista de cursos
+![Lista de cursos](evidencias/02_lista_cursos.png)
+
+### 3. Detalle del curso
+![Detalle del curso](evidencias/03_detalle_curso.png)
+
+## Evidencias de instalación y ejecución
+
+Las evidencias de `flutter doctor` y `flutter devices` se encuentran en la carpeta `evidencias/`.
+
+## Ejecución del proyecto
+
+Para ejecutar la aplicación:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Validación
+
+Se ejecutaron los comandos:
+
+```bash
+flutter analyze
+flutter test
+```
+
+La prueba automatizada finalizó correctamente.
